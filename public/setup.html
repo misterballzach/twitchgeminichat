@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bot Setup</title>
+    <link rel="stylesheet" href="setup.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bot Setup</h1>
+        <p>Please enter your credentials to configure the bot. You only need to do this once.</p>
+        <form id="setupForm">
+            <h2>Twitch Credentials</h2>
+            <label for="twitchUsername">Bot Username</label>
+            <input type="text" id="twitchUsername" required>
+
+            <label for="twitchOAuth">Bot OAuth Password</label>
+            <input type="password" id="twitchOAuth" required placeholder="oauth:your_token">
+
+            <label for="twitchChannel">Channel to Join</label>
+            <input type="text" id="twitchChannel" required>
+
+            <h2>Gemini API Key</h2>
+            <label for="geminiApiKey">API Key</label>
+            <input type="password" id="geminiApiKey" required>
+
+            <button type="submit">Save Configuration</button>
+        </form>
+    </div>
+    <script src="setup.js"></script>
+</body>
+</html>
